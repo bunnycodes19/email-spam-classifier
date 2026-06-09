@@ -82,7 +82,7 @@ To use a Kaggle or manually downloaded file, save it under `data/raw/` and updat
 For the full downloaded dataset:
 
 ```powershell
-.\.venv\Scripts\spam-classifier train --config config/full.json
+    .\.venv\Scripts\spam-classifier train --config config/full.json
 ```
 
 This writes:
